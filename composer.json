@@ -1,0 +1,8 @@
+{
+    "name": "wispr/format",
+    "description": "Formatting helpers: money, dates, numbers, strings. Pure, locale-aware.",
+    "type": "library",
+    "license": "MIT",
+    "require": { "php": "^8.6" },
+    "autoload": { "psr-4": { "Wispr\\Format\\": "src/" } }
+}
